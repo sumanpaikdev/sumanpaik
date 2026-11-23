@@ -47,6 +47,22 @@ window.PORTFOLIO_DATA = {
       synopsis: ""
     },
     {
+      slug: "philosophical-zombies",
+      title: "Philosophical Zombies",
+      type: "Feature Film",
+      year: "",
+      status: "working on it...",
+      copyright: "",
+      poster: "assets/poster/zombies.png",
+      logline: "",
+      genre: "",
+      themes: "",
+      treatment: "",
+      screenplay: "",
+      copyrightcertificate: "",
+      synopsis: ""
+    },
+    {
       slug: "ostrich-the-freedom-trap",
       title: "Ostrich: The Freedom Trap",
       type: "Feature Film",
@@ -76,7 +92,7 @@ window.PORTFOLIO_DATA = {
       treatment: "",
       screenplay: "",
       copyrightcertificate: "",
-      synopsis: "In a world beyond our dimension, a grieving ruler unleashes a curse that plunges an entire civilization into eternal darkness. As the last survivors face extinction, they perform a forbidden ritual, sending the living essence of their civilization across dimensions. Eventually, it reaches Earth. \n\n Years later, two beings emerge from that essence, both gifted with the power to regenerate. One is consumed by violence from birth and is captured by the military, who keep him imprisoned and hidden from society. The other is rescued and raised by monks. He grows into a compassionate young man who uses his extraordinary gift to save lives. His name is Sai. \n Sai becomes a humble firefighter, dedicating his life to protecting others while hiding the truth of what he is. For the first time, he believes he has found a life where he can belong. \n Then he meets Aaru, a fearless firefighter trainee. Her warmth slowly draws him out of his isolation. For the first time, Sai allows himself to imagine a future.\n That future shatters when the other being escapes military captivity and unleashes a wave of brutal killings. During a catastrophic disaster, Sai confronts him to save innocent lives, but watches helplessly as Aaru is killed. \n Sai loses control. The power he has spent his entire life suppressing finally breaks free. —The confrontation reveals a terrifying truth: Sai and the killer belong to the same forgotten species. Their kind was never meant simply to survive on Earth. It was destined to replace humanity. \n\n Afraid that his existence could one day threaten the people he loves, Sai retreats to the monastery. But the killer's attacks continue, pushing humanity closer to extinction. Sai returns, choosing once again to protect the people who fear what he truly is.\n Now faced with the truth of his origins, Sai must make an impossible choice: preserve his own kind and allow humanity to perish, or destroy his species to save the human family he has chosen. \n The killer chooses revenge. He awakens the dormant life of their species beneath the Earth, unleashing a monstrous swarm upon the city. As the invasion spreads, civilization begins to collapse and emergency forces struggle to hold it back. Sai descends into the heart of the living colony, where he confronts the only other being of his kind. —To stop the invasion, he destroys the source of his own species, severing the last connection to his origins. \n\n But the badly wounded killer survives. With humanity still in his sights, he launches one final assault, determined to destroy it with his last breath. \n Sai knows there is only one way to stop him. He gives his life to destroy the killer and save humanity. \n\n Sai's death becomes a quiet legend among the people he saved. As the city rebuilds, Aaru discovers that the mysterious child who once saved her life was Sai—the boy who had promised to always stay by her side. —He kept that promise. \n Sai could have lived forever. Instead, he chose to make humanity live."
+      synopsis: "In a world beyond our dimension, a civilization is consumed by a curse, forcing its last survivors to send the essence of their existence across dimensions in a desperate attempt to preserve their kind. Eventually, that essence reaches Earth. \n Years later, two extraordinary beings emerge from it, both possessing the power to regenerate. One is captured by the military and held in secret captivity, where violence shapes his existence. The other is rescued and raised by monks, growing into a compassionate man who dedicates his life to saving others. His name is SAI. \n SAI finds purpose and a sense of belonging among the humans he has come to call family, dedicating his life to protecting them. But his peaceful existence is threatened when the other being escapes military captivity, unleashing a wave of destruction upon humanity. \n When SAI is forced to confront him, a terrifying truth emerges: they belong to a forgotten species whose ultimate purpose is not to coexist with humanity, but to replace it. \n The revelation turns SAI's entire existence upside down. The people he loves are the very ones his own kind is destined to destroy. As humanity faces extinction, SAI must make an impossible choice: stand with his own kind or turn against his species to save the human family he calls his own. "
     },
     {
       slug: "the-father-i-love-to-fear",
