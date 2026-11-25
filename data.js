@@ -53,7 +53,7 @@ window.PORTFOLIO_DATA = {
       year: "",
       status: "working on it...",
       copyright: "",
-      poster: "assets/poster/zombies.png",
+      poster: "assets/poster/zombies.jpg",
       logline: "",
       genre: "",
       themes: "",
@@ -92,7 +92,7 @@ window.PORTFOLIO_DATA = {
       treatment: "",
       screenplay: "",
       copyrightcertificate: "",
-      synopsis: "In a world beyond our dimension, a civilization is consumed by a curse, forcing its last survivors to send the essence of their existence across dimensions in a desperate attempt to preserve their kind. Eventually, that essence reaches Earth. \n Years later, two extraordinary beings emerge from it, both possessing the power to regenerate. One is captured by the military and held in secret captivity, where violence shapes his existence. The other is rescued and raised by monks, growing into a compassionate man who dedicates his life to saving others. His name is SAI. \n SAI finds purpose and a sense of belonging among the humans he has come to call family, dedicating his life to protecting them. But his peaceful existence is threatened when the other being escapes military captivity, unleashing a wave of destruction upon humanity. \n When SAI is forced to confront him, a terrifying truth emerges: they belong to a forgotten species whose ultimate purpose is not to coexist with humanity, but to replace it. \n The revelation turns SAI's entire existence upside down. The people he loves are the very ones his own kind is destined to destroy. As humanity faces extinction, SAI must make an impossible choice: stand with his own kind or turn against his species to save the human family he calls his own. "
+      synopsis: "In a world beyond our dimension, a civilization is consumed by a curse, forcing its last survivors to send the essence of their existence across dimensions in a desperate attempt to preserve their kind. Eventually, that essence reaches Earth. \n\n Years later, two extraordinary beings emerge from it, both possessing the power to regenerate. One is captured by the military and held in secret captivity, where violence shapes his existence. The other is rescued and raised by monks, growing into a compassionate man who dedicates his life to saving others. His name is SAI. \n\n SAI finds purpose and a sense of belonging among the humans he has come to call family, dedicating his life to protecting them. But his peaceful existence is threatened when the other being escapes military captivity, unleashing a wave of destruction upon humanity. \n\n When SAI is forced to confront him, a terrifying truth emerges: they belong to a forgotten species whose ultimate purpose is not to coexist with humanity, but to replace it. \n\n The revelation turns SAI's entire existence upside down. The people he loves are the very ones his own kind is destined to destroy. As humanity faces extinction, SAI must make an impossible choice: stand with his own kind or turn against his species to save the human family he calls his own. "
     },
     {
       slug: "the-father-i-love-to-fear",
