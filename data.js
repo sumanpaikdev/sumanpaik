@@ -63,7 +63,7 @@ window.PORTFOLIO_DATA = {
       synopsis: ""
     },
     {
-      slug: "ostrich-the-freedom-trap",
+      slug: "ostrich-made-to-survive",
       title: "Ostrich: Made To Survive",
       type: "Feature Film",
       year: "",
