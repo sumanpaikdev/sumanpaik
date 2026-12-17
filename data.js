@@ -31,6 +31,22 @@ window.PORTFOLIO_DATA = {
   */
   projects: [
     {
+      slug: "sparsholipi",
+      title: "Sparsholipi",
+      type: "Short Film",
+      year: "",
+      status: "Script Of Touch— echoes Braille, symbolizing two people reading each other's hearts through invisible touch.",
+      copyright: "",
+      poster: "assets/poster/shortfilm01.jpg",
+      logline: "",
+      genre: "",
+      themes: "",
+      treatment: "",
+      screenplay: "",
+      copyrightcertificate: "",
+      synopsis: ""
+    },
+    {
       slug: "avases",
       title: "Avases (3141CE)",
       type: "Feature Film",
